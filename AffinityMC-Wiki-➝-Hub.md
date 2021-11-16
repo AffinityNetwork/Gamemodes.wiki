@@ -1,0 +1,1 @@
+The Hub is the gateway to all of our other gamemodes. In these said server(s) you can navigate to all of our gamemodes as well as apply cosmetics and have fun with other users! 
